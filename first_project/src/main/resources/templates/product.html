@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org" xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+    layout:decorate="~{layout/base}">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Top Deals Layout</title>
+    <style>
+      
+    </style>
+</head>
+
+<body>
+    <main layout:fragment="content">
+    <div class="container py-4">
+
+        <!-- CATEGORY 1 -->
+        <div class="mb-5">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <h4 class="fw-bold">Camera's Top Deals</h4>
+                <a th:href="@{/categories/dslr} " style="text-decoration: none;"><span class="fs-2 text-danger fw-bold">→</span></a>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-md-3 col-sm-6">
+                    <div class="text-center">
+                        <img class="img-fluid rounded"
+                            th:src="@{/images/cameras/c3.png}">
+                        <div class="fw-bold mt-2">Canon Camera's</div>
+                        <div class="text-success">Min. 20% Off</div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-sm-6">
+                    <div class="text-center">
+                        <img class="img-fluid rounded"
+                             th:src="@{/images/cameras/c4.png}">
+                        <div class="fw-bold mt-2">Nikkon Camera's</div>
+                        <div class="text-success">Min. 10% Off</div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-sm-6">
+                    <div class="text-center">
+                        <img class="img-fluid rounded"
+                             th:src="@{/images/cameras/c5.png}">
+                        <div class="fw-bold mt-2">Sony Camera's</div>
+                        <div class="text-success">Min. 30% Off</div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-sm-6">
+                    <div class="text-center">
+                        <img class="img-fluid rounded"
+                             th:src="@{/images/cameras/c2.webp}">
+                        <div class="fw-bold mt-2">Old Camera's</div>
+                        <div class="text-success">Min. 50% Off</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- CATEGORY 2 -->
+        <div class="mb-5">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <h4 class="fw-bold">Drones</h4>
+                <a th:href="@{/categories/drones} " style="text-decoration: none;"><span class="fs-2 text-danger fw-bold">→</span></a>
+            </div>
+
+            <div class="row g-4">
+                
+                <div class="col-md-3 col-sm-6">
+                    <div class="text-center">
+                        <img class="img-fluid rounded"
+                             th:src="@{/images/drones/dr1.png}">
+                        <div class="fw-bold mt-2">Diji Action Drones</div>
+                        <div class="text-success">Min. 50% Off</div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-sm-6">
+                    <div class="text-center">
+                        <img class="img-fluid rounded"
+                             th:src="@{/images/drones/dr2.png}">
+                        <div class="fw-bold mt-2">$k Shooting Drones</div>
+                        <div class="text-success">Min. 50% Off</div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-sm-6">
+                    <div class="text-center">
+                        <img class="img-fluid rounded"
+                            th:src="@{/images/drones/dr3.png}">
+                        <div class="fw-bold mt-2">More Stabalization</div>
+                        <div class="text-success">Min. 50% Off</div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-sm-6">
+                    <div class="text-center">
+                        <img th:src="@{/images/drones/dr4.png}" class="img-fluid rounded">
+                        <div class="fw-bold mt-2">Mini Spy drones</div>
+                        <div class="text-success">Min. 50% Off</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- CATEGORY 3 -->
+        <div class="mb-5">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <h4 class="fw-bold">Best Deals on Action Camera's</h4>
+                <a th:href="@{/categories/dslr} " style="text-decoration: none;"><span class="fs-2 text-danger fw-bold">→</span></a>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-md-3 col-sm-6">
+                    <div class="text-center">
+                        <img class="img-fluid rounded"
+                            th:src="@{/images/action/ac1.jpg}">
+                        <div class="fw-bold mt-2">Diji Osmos</div>
+                        <div class="text-success">Min. 50% Off</div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-sm-6">
+                    <div class="text-center">
+                        <img class="img-fluid rounded"
+                            th:src="@{/images/action/ac2.jpg}">
+                        <div class="fw-bold mt-2">GoPro Hero 12</div>
+                        <div class="text-success">Min. 50% Off</div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-sm-6">
+                    <div class="text-center">
+                        <img class="img-fluid rounded"
+                            th:src="@{/images/action/ac3.png}">
+                        <div class="fw-bold mt-2">diji 360</div>
+                        <div class="text-success">Min. 50% Off</div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-sm-6">
+                    <div class="text-center">
+                        <img class="img-fluid rounded"
+                            th:src="@{/images/action/ac4.jpeg}">
+                        <div class="fw-bold mt-2">Digi 360 Vr</div>
+                        <div class="text-success">Min. 50% Off</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+
+    
+</main>
+
+
+</body>
+
+</html>

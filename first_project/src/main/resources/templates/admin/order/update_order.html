@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Update Order</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container mt-4">
+    <h2 class="mb-4">Update Order</h2>
+
+    <!-- Update Order Form -->
+    <form th:action="@{/admin/order/update}" method="post" th:object="${order}">
+
+        <!-- Hidden Order ID -->
+        <input type="hidden" th:field="*{id}">
+
+        <!-- Product/Camera Dropdown -->
+        <div class="mb-3">
+            <label class="form-label">Camera</label>
+            <select class="form-select" th:field="*{camera.id}" required>
+                <option th:each="p : ${products}"
+                        th:value="${p.id}"
+                        th:text="${p.name}">
+                </option>
+            </select>
+        </div>
+
+        <!-- Address Dropdown -->
+        <div class="mb-3">
+            <label class="form-label">Shipping Address</label>
+            <select class="form-select" th:field="*{address.id}" required>
+                <option th:each="addr : ${addresses}"
+                        th:value="${addr.id}"
+                        th:text="${addr.name + ' , ' + addr.city}">
+                </option>
+            </select>
+        </div>
+
+        <!-- Quantity -->
+        <div class="mb-3">
+            <label class="form-label">Quantity</label>
+            <input type="number" class="form-control" th:field="*{quantity}" required>
+        </div>
+
+        <!-- Total Price -->
+        <div class="mb-3">
+            <label class="form-label">Total Price (₹)</label>
+            <input type="number" class="form-control" th:field="*{totalPrice}" required>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Update Order</button>
+        <a th:href="@{/admin/order}" class="btn btn-secondary ms-3">Cancel</a>
+    </form>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

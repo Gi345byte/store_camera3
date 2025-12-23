@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Best Sellers</title>
+</head>
+
+<body>
+    <div class="container my-5" th:fragment="bestsell">
+        <h3 class="fw-bold mb-3">Best Sellers</h3>
+
+        <div class="row g-4">
+
+            <!-- LOOP CAMERAS -->
+            <div class="col-md-3" th:each="c,i : ${cameras}">
+                <div class="card shadow-sm product-card">
+
+                    <img th:src="@{'/admin/cameras/image/' + ${c.id}}" class="card-img-top">
+
+                    <div class="card-body">
+                        <h5 class="card-title" th:text="${c.name}"></h5>
+                        <p th:text="'₹' + ${c.sellingPrice}"></p>
+                        <p th:text="'₹' + ${c.discountedPrice}"></p>
+
+                        <a th:href="@{/camera/{id}(id=${c.id})}" class="btn btn-danger btn-sm">View Details</a>
+                    </div>
+                </div>
+            </div>
+            <!-- END LOOP -->
+
+        </div>
+    </div>
+</body>
+
+</html>

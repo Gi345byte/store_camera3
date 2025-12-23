@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org" xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" th:href="@{css/style.css}">
+</head>
+
+<body>
+    <!-- <div class="container my-5" th:fragment="categories">
+        <h3 class="fw-bold mb-3">Categories</h3>
+        <div class="row g-3">
+            <div class="col-md-3">
+                <div class="p-3 border rounded text-center bg-white shadow-sm">DSLR</div>
+            </div>
+            <div class="col-md-3">
+                <div class="p-3 border rounded text-center bg-white shadow-sm">Mirrorless</div>
+            </div>
+            <div class="col-md-3">
+                <div class="p-3 border rounded text-center bg-white shadow-sm">Lenses</div>
+            </div>
+            <div class="col-md-3">
+                <div class="p-3 border rounded text-center bg-white shadow-sm">Accessories</div>
+            </div>
+        </div>
+    </div> -->
+
+
+   <div class="container my-4 justify-content-center" th:fragment="categories" >
+    <!-- <h3 class="fw-bold mb-3">Categories</h3> -->
+    <div class="row  g-2">
+        <div class="col-auto col-3">
+            <div class="category-card p-2 border  text-center bg-danger shadow-sm semi-round"><a th:href="@{/categories/dslr}" class="text-white" style="text-decoration: none;">dslr</a></div>
+        </div>
+        <!-- <div class="col col-1">
+            <div class="category-card p-2 border text-center bg-danger shadow-sm semi-round"><a th:href="@{/categories/mirrorless}" class="text-white" style="text-decoration: none;">Mirrorless</a></div>
+        </div>
+        <div class="col col-1">
+            <div class="category-card p-2 border  text-center bg-danger shadow-sm semi-round"><a th:href="@{/categories/lenses}" class="text-white" style="text-decoration: none;">Lenses</a></div>
+        </div>
+        <div class="col col-2">
+            <div class="category-card p-2 border  text-center bg-danger shadow-sm semi-round"><a th:href="@{/categories/accessories}" class="text-white" style="text-decoration: none;">Accessories</a></div>
+        </div> -->
+        <div class="col-auto col-3">
+            <div class="category-card p-2 border  text-center bg-danger shadow-sm semi-round"><a th:href="@{/categories/actioncamera}" target="_blank" class="text-white" style="text-decoration: none;">Action camera</a></div>
+        </div>
+        <div class="col-auto col-3">
+            <div class="category-card p-2 border  text-center bg-danger shadow-sm semi-round"><a th:href="@{/categories/insta_360}" class="text-white" style="text-decoration: none;">360 Cameras</a></div>
+        </div>
+        <div class="col-auto col-md-3">
+            <div class="category-card p-2 border  text-center bg-danger shadow-sm semi-round"><a th:href="@{/categories/drones}" class="text-white" style="text-decoration: none;">Drones</a></div>
+        </div>
+    </div>
+</div>
+
+</body>
+
+</html>

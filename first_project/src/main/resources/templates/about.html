@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en"  xmlns:th="http://www.thymeleaf.org"  xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout" layout:decorate="~{layout/base}">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+      
+
+    <main layout:fragment="content">
+
+    <section class="container py-5">
+        <div class="row align-items-center">
+            <div class="col-md-6 mb-4 mb-md-0">
+                <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f" class="img-fluid rounded shadow"
+                    alt="Camera Store">
+            </div>
+            <div class="col-md-6">
+                <h2 class="fw-bold mb-3">Who We Are</h2>
+                <p class="text-muted">
+                    Welcome to <strong>CameraZone</strong> — your trusted destination for premium cameras,
+                    lenses, and photography accessories. Since our inception, we’ve been passionate about
+                    helping photographers and creators capture the world through their lens.
+                </p>
+                <p class="text-muted">
+                    Whether you’re a beginner exploring your first DSLR or a professional looking for
+                    high-end gear, we provide expert guidance and top-quality products from leading brands.
+                </p>
+                <a th:href="@{product}" class="btn btn-warning mt-3">Shop Now</a>
+            </div>
+        </div>
+    </section>
+
+    </main>
+</body>
+
+</html>

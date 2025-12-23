@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org" xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+    layout:decorate="~{layout/base}">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link th:href="@{/css/style.css}" rel="stylesheet">
+    <style>
+        body,
+        html {
+            height: 100%;
+            margin: 0;
+        }
+
+        .login-wrapper {
+            display: flex;
+            justify-content: center;
+            /* horizontal center */
+            align-items: center;
+            /* vertical center */
+            height: 100vh;
+            /* full viewport height */
+            background-color: #f8f9fa;
+            /* optional light background */
+        }
+
+        .login-card {
+            padding: 2rem;
+            border-radius: 20px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            background-color: #ffffff;
+            max-width: 400px;
+            width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+    <main layout:fragment="content">
+
+        <div class="login-wrapper">
+            <div class="login-card">
+                <h2 class="login-title text-center mb-4 fw-bold">Login</h2>
+
+                <form th:action="@{/login}" method="post">
+                    <input type="hidden" th:name="${_csrf.parameterName}" th:value="${_csrf.token}" />
+
+                    <div class="mb-3">
+                        <label class="form-label">Username</label>
+                        <input type="text" name="username" class="form-control" placeholder="Enter username" required />
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Password</label>
+                        <input type="password" name="password" class="form-control" placeholder="Enter password"
+                            required />
+                    </div>
+
+                    <button type="submit" class="btn btn-danger w-100">Login</button>
+                </form>
+
+                <div class="register-link mt-3 text-center">
+                    <a th:href="@{/signup}">Don't have an account? Register</a>
+                </div>
+
+                <p th:if="${param.error}" class="text-danger mt-2 text-center">Invalid username or password!</p>
+                <p th:if="${param.logout}" class="text-success mt-2 text-center">Logged out successfully.</p>
+            </div>
+        </div>
+
+
+    </main>
+</body>
+
+</html>

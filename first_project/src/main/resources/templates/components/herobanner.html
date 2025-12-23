@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org" xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" th:href="@{css/style.css}">
+
+</head>
+
+<body>
+
+    <div class="container my-5" th:fragment="herobanner">
+
+        <div class="carousel-wrapper">
+
+            <!-- LEFT button -->
+            <button class="carousel-btn left-btn">&#10094;</button>
+
+            <div class="carousel-slider">
+                <div class="carousel-track ">
+
+                    <!-- <div class="col-md-3 ">
+                        <a href="#" class="camera-box text-decoration-none">
+                            <div class="box-content">
+                                <img th:src="@{images/ban1.jpg}" class="camera-img">
+                                <h5 class="camera-name">Canon</h5>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="col-md-3">
+                        <a href="#" class="camera-box text-decoration-none">
+                            <div class="box-content">
+                                <img th:src="@{images/ban2.jpeg}" class="camera-img">
+                                <h5 class="camera-name">Nikkon</h5>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="col-md-3">
+                        <a href="#" class="camera-box text-decoration-none">
+                            <div class="box-content">
+                                <img th:src="@{images/ban3.webp}" class="camera-img">
+                                <h5 class="camera-name">Sony Alpha</h5>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-md-3">
+                        <a href="#" class="camera-box text-decoration-none">
+                            <div class="box-content">
+                                <img th:src="@{images/cameras/c2.webp}" class="camera-img">
+                                <h5 class="camera-name">Sony gamma</h5>
+                            </div>
+                        </a>
+                    </div>
+
+                     <div class="col-md-3">
+                        <a href="#" class="camera-box text-decoration-none">
+                            <div class="box-content">
+                                <img th:src="@{images/cameras/c3.png}" class="camera-img">
+                                <h5 class="camera-name">Sony beta</h5>
+                            </div>
+                        </a>
+                    </div>
+
+                     <div class="col-md-3">
+                        <a href="#" class="camera-box text-decoration-none">
+                            <div class="box-content">
+                                <img th:src="@{images/cameras/c4.png}" class="camera-img">
+                                <h5 class="camera-name">Olkama</h5>
+                            </div>
+                        </a>
+                    </div>
+
+                     <div class="col-md-3">
+                        <a href="#" class="camera-box text-decoration-none">
+                            <div class="box-content">
+                                <img th:src="@{images/cameras/c5.png}" class="camera-img">
+                                <h5 class="camera-name">bereto</h5>
+                            </div>
+                        </a>
+                    </div> -->
+
+
+                    <div class="carousel-track">
+                        <div class="col-md-3" th:each="c : ${carouselcameras}">
+                            <a th:href="@{'/camera/' + ${c.id}}" class="camera-box text-decoration-none">
+                                <div class="box-content">
+                                    <img th:src="@{'/admin/cameras/image/' + ${c.id}}" class="camera-img">
+                                    <h5 class="camera-name" th:text="${c.name}"></h5>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+
+
+
+                </div>
+            </div>
+
+            <!-- RIGHT button -->
+            <button class="carousel-btn right-btn">&#10095;</button>
+
+        </div>
+
+    </div>
+
+
+    <!-- simple cards -->
+    <!-- <div class="container my-5" th:fragment="herobanner"> -->
+    <!-- <div class="p-5 bg-secondary-subtle text-secondary-emphasis text-white rounded shadow text-center"> -->
+
+    <!-- <h1 class="fw-bold mb-4">Choose Your Camera</h1> -->
+
+    <!-- <div class="row g-4 justify-content-center"> -->
+
+    <!-- Camera Box 1 -->
+    <!-- <div class="col-md-3">
+                <a href="#" class="camera-box text-decoration-none">
+                    <div class="box-content">
+                        <img th:src="@{images/ban1.jpg}" alt="Canon R8" class="camera-img">
+                        <h5 class="camera-name">Canon</h5>
+                    </div>
+                </a>
+            </div> -->
+
+    <!-- Camera Box 2 -->
+    <!-- <div class="col-md-3">
+                <a href="#" class="camera-box text-decoration-none">
+                    <div class="box-content">
+                        <img th:src="@{images/ban2.jpeg}" alt="Canon R8" class="camera-img">
+                        <h5 class="camera-name">Nikkon </h5>
+                    </div>
+                </a>
+            </div> -->
+
+    <!-- Camera Box 3 -->
+    <!-- <div class="col-md-3">
+                <a href="#" class="camera-box text-decoration-none">
+                    <div class="box-content">
+                        <img th:src="@{images/ban3.webp}" alt="Canon R8" class="camera-img">
+                        <h5 class="camera-name">Sony Alpha </h5>
+                    </div>
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+    </div> -->
+
+
+
+
+
+
+
+    <!-- back and forth effect  -->
+
+    <!-- <div class="train-slider-wrapper" th:fragment="herobanner"> -->
+
+    <!-- Left Button (outside) -->
+    <!-- <button class="train-btn left-btn">&#10094;</button>
+
+        <div class="train-slider" id="trainSlider">
+            <div class="train-track">
+
+                <div class="train-card">
+                    <img th:src="@{images/ban1.jpg}" alt="">
+                    <h5>Canon</h5>
+                </div>
+
+                <div class="train-card"> -->
+    <!-- <img th:src="@{images/ban2.jpeg}" alt="">
+                    <h5>Nikkon</h5>
+                </div>
+
+                <div class="train-card">
+                    <img th:src="@{images/ban3.webp}" alt="">
+                    <h5>Sony Alpha</h5>
+                </div>
+
+            </div>
+        </div> -->
+
+    <!-- Right Button (outside) -->
+    <!-- <button class="train-btn right-btn">&#10095;</button>
+
+    </div> -->
+
+
+    <script th:src="@{js/script.js}"></script>
+</body>
+
+</html>

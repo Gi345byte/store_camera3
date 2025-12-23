@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout">
+
+<head>
+    <title>Admin Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+        /* Base Styles */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #fff4e6;
+            transition: background 0.3s ease;
+        }
+
+        /* Navbar */
+        .navbar {
+            background: linear-gradient(90deg, #ff4b5c, #ffc371);
+            padding: 15px 20px;
+            color: white;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .navbar h2 {
+            margin: 0;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 240px;
+            background: #ff4b5c;
+            color: white;
+            height: 100vh;
+            position: fixed;
+            top: 0;
+            left: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            /* Center elements vertically */
+            align-items: center;
+            /* Center elements horizontally */
+            transition: all 0.3s ease;
+        }
+
+        .sidebar .menu {
+            width: 100%;
+        }
+
+        .sidebar a {
+            display: block;
+            padding: 14px 0;
+            color: #fff8f0;
+            text-decoration: none;
+            font-weight: 500;
+            border-left: 4px solid transparent;
+            transition: all 0.3s ease;
+            text-align: center;
+            width: 100%;
+        }
+
+        .sidebar a:hover,
+        .sidebar a.active {
+            background: #ff785f;
+            color: #ffffff;
+            border-left: 4px solid #ffd700;
+            padding-left: 10px;
+        }
+
+        /* Logout button */
+        .sidebar .logout {
+            margin-top: 20px;
+        }
+
+        .sidebar .logout button {
+            background: #ffd700;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-weight: 500;
+            color: #ff4b5c;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .sidebar .logout button:hover {
+            background: #ffea70;
+            transform: translateY(-2px) scale(1.05);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Content area */
+        .content {
+            margin-left: 260px;
+            padding: 40px;
+            transition: margin-left 0.3s ease;
+        }
+
+        .content h2 {
+            text-align: center;
+            color: #ff4b5c;
+            margin-bottom: 40px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        /* Form styling */
+        form {
+            background: #ff785f;
+            padding: 25px;
+            width: 220px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+            transition: all 0.3s ease;
+        }
+
+        form:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        label {
+            display: block;
+            margin: 12px 0 6px;
+            color: #fff8f0;
+        }
+
+        input[type="text"],
+        input[type="password"] {
+            width: 100%;
+            padding: 8px;
+            border-radius: 6px;
+            border: none;
+            margin-top: 4px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px 15px;
+            border-radius: 6px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Scrollbar for sidebar */
+        .sidebar {
+            overflow-y: auto;
+        }
+
+        .sidebar::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        .sidebar::-webkit-scrollbar-thumb {
+            background: #ffd700;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <div class="navbar">
+        <h2>Dashboard</h2>
+    </div>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <div class="menu">
+            <a th:href="@{/admin/user}" class="active">Manage Users</a>
+            <a th:href="@{/admin/cameras}">Manage Cameras</a>
+            <!-- <a th:href="@{/admin/orders}">Manage Orders</a> -->
+            <a th:href="@{/admin/cart}">Manage Cart</a>
+            <a th:href="@{/admin/addresses}">Manage Address</a>
+        </div>
+
+        <form th:action="@{/logout}" method="post" class="logout">
+            <button type="submit">Logout</button>
+        </form>
+    </div>
+
+    <!-- Content area -->
+    <div class="content" layout:fragment="content">
+        <h2>Welcome to Admin Panel</h2>
+    </div>
+
+</body>
+
+</html>

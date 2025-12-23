@@ -1,0 +1,93 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+</head>
+
+<body>
+    <div class="container my-5" th:fragment="bestsell">
+        <h3 class="fw-bold mb-3">Best Sellers</h3>
+        <div class="row g-4">
+
+            <div class="card shadow-sm product-card">
+                <div class="col-md-2" th:each="c : ${cameras}">
+                    <div class="card shadow-sm product-card">
+                        <img th:src="@{'/admin/cameras/image/' + ${c.id}}" class="card-img-top">
+                        <div class="card-body">
+                            <h5 class="card-title" th:text="${c.name}"></h5>
+                            <p th:text="'₹' + ${c.price}"></p>
+                            <a th:href="@{'/camera/' + ${c.id}}" class="btn btn-danger w-100">View Details</a>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+
+                <!-- <div class="col-md-2">
+                    <img th:src="@{'/admin/cameras/image/' + ${c.id}}" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title" th:text="${c.name}">Sony A7 IV</h5>
+                        <p th:text="'Rp'+ ${c.price}">₹2,24,999</p>
+                        <a th:href="@{'/camera/' + ${c.id}}" class="btn btn-danger w-100">View Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-2">
+                <div class="card shadow-sm product-card">
+                    <img th:src="@{images/cameras/c4.png}" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Canon EOS R8</h5>
+                        <p>₹1,49,999</p>
+                        <a href="#" class="btn btn-danger w-100">View Details</a>
+                    </div>
+                </div>
+            </div>
+
+             drones  -->
+                <!-- <div class="col-md-2">
+                    <div class="card shadow-sm product-card">
+                        <img th:src="@{images/drones/dr1.png}" class="card-img-top ">
+                        <div class="card-body">
+                            <h5 class="card-title">Diji Raptor</h5>
+                            <p>₹1,49,999</p>
+                            <a href="#" class="btn btn-danger w-100">View Details</a>
+                        </div>
+                    </div>
+                </div> -->
+                <!-- action camera -->
+                <!-- <div class="col-md-2">
+                    <div class="card shadow-sm product-card">
+                        <img th:src="@{images/action/ac1.jpg}" class="card-img-top ">
+                        <div class="card-body">
+                            <h5 class="card-title">GoPro Hero 11</h5>
+                            <p>₹1,49,999</p>
+                            <a href="#" class="btn btn-danger w-100">View Details</a>
+                        </div>
+                    </div>
+                </div> -->
+
+                <!-- insta 360 -->
+                <!-- <div class="col-md-2">
+                    <div class="card shadow-sm product-card">
+                        <img th:src="@{images/360/3601.jpg}" class="card-img-top ">
+                        <div class="card-body">
+                            <h5 class="card-title">insta 360</h5>
+                            <p>₹1,49,999</p>
+                            <a href="#" class="btn btn-danger w-100">View Details</a>
+                        </div>
+                    </div>
+                </div> --> 
+
+            </div>
+        </div>
+</body>
+
+</html> 
